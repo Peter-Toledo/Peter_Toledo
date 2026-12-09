@@ -69,43 +69,27 @@ Experience in **SAP2000, ETABS, Revit and Autodesk Construction Cloud (ACC)**, w
 
 # 📂 Featured Project Examples
 
-### BIM Structural Model Example
+## BIM Structural Model Example
 <img src="images/bim_model_example.png" width="600">
 
-### Structural Analysis Model (SAP2000)
+## Structural Analysis Model (SAP2000)
 <img src="images/sap2000_model_example.png" width="600">
 
-### Quantity Takeoff from BIM Model
+## Quantity Takeoff from BIM Model
 <img src="images/quantity_takeoff_example.png" width="600">
 
 ---
 
-## 📜 Certifications
+# 📜 Certificaciones
 
-🔹 **Ingeniería Sísmica y Dinámica Estructural**  
-Ingenium — 2026 
-📄 [Certificate 01](https://1drv.ms/b/c/f6570a96a7cb2f79/IQCm3D0jwPeDQo4Tl4emQo79AfLh18kdNxS1cpBeU2uvypY?e=YWdSWC)
-📄 [Certificate 02](https://1drv.ms/b/c/f6570a96a7cb2f79/IQBNA7oDrjDTRbsUHcjXKSs7ARpXMiExqYgPadg8YjqFJKI?e=LXJsm3)
-
-🔹 **Especialista Modelador Structure – Nivel Profesional**  
-Fractal Studio — 2023 
-📄 [Certificate](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2BkMAAAAAAUoawpkYokNl4guUZjTMToU?e=V9gVC4)
-
-🔹 **Diseño Sísmico de Elementos de Concreto Armado**  
-TEDI — 2023 
-📄 [Certificate](https://tu-enlace-onedrive)
-
-🔹 **Modelador BIM con Revit MEP y Architecture**  
-SENCICO — 2022 
-📄 [Certificate](https://tu-enlace-onedrive)
-
-🔹 **Congreso Nacional de Estudiantes de Ingeniería Civil (CONEIC)**  
-Arequipa — 2022 
-📄 [Certificate](https://tu-enlace-onedrive)
-
-🔹 **Programa de Especialización en AutoCAD**  
-CEPS – UNI — 2018 
-📄 [Certificate](https://tu-enlace-onedrive)
+| Curso / Programa | Institución | Fecha de emisión | Certificado |
+| :--- | :--- | :---: | :---: |
+| **Ingeniería Sísmica y Dinámica Estructural** | Ingenium | [Mes] 2026 | 📄 [Certificado 01](https://1drv.ms/b/c/f6570a96a7cb2f79/IQCm3D0jwPeDQo4Tl4emQo79AfLh18kdNxS1cpBeU2uvypY?e=YWdSWC) <br> 📄 [Certificado 02](https://1drv.ms/b/c/f6570a96a7cb2f79/IQBNA7oDrjDTRbsUHcjXKSs7ARpXMiExqYgPadg8YjqFJKI?e=LXJsm3) |
+| **Especialista Modelador Structure – Nivel Profesional** | Fractal Studio | [Mes] 2023 | 📄 [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2BkMAAAAAAUoawpkYokNl4guUZjTMToU?e=V9gVC4) |
+| **Diseño Sísmico de Elementos de Concreto Armado** | TEDI | [Mes] 2023 | 📄 [Ver certificado](https://tu-enlace-onedrive) |
+| **Modelador BIM con Revit MEP y Architecture** | SENCICO | [Mes] 2022 | 📄 [Ver certificado](https://tu-enlace-onedrive) |
+| **Congreso Nacional de Estudiantes de Ingeniería Civil (CONEIC)** | Arequipa | [Mes] 2022 | 📄 [Ver certificado](https://tu-enlace-onedrive) |
+| **Programa de Especialización en AutoCAD** | CEPS – UNI | [Mes] 2018 | 📄 [Ver certificado](https://tu-enlace-onedrive) |
 
 ---
 
@@ -117,49 +101,4 @@ CEPS – UNI — 2018
 
 [linkedin]: https://www.linkedin.com/in/peter-toledo
 
-
-<!--
-Ejemplo para agregar título de proyecto vinculado
-- <b>Data Structures and Algorithms Practice (AlgoExpert)</b>
-  - [Praciting DS & Algos in Python](https://github.com/joshmadakor1/Algorithms-Practice)
-- <b>Full Stack Web App (React, NodeJS, Azure, and Machine Learning Components)</b>
-  - [Image Analysis Middleware](https://github.com/joshmadakor1/4chan-Image-Analysis-Middleware-C964) <b><i>(Potentially NSFW)</b></i>
-- <b>PowerShell</b>
-  - [Windows EventLog: Failed RDP Logins Source IP to full GeoData Conversion](https://github.com/joshmadakor1/Sentinel-Lab)
-  - [JWipe (Disk Wiping Utility)](https://github.com/joshmadakor1/Jwipe.PowerShell)
-  - [Active Directory Bulk User Creation](https://github.com/joshmadakor1/AD_PS)
-  - [FIM (File Integrity Monitor)](https://github.com/joshmadakor1/PowerShell-Integrity-FIM)
-- <b>C# (.NET Desktop Applications)</b>
-  - [Ransomware Proof of Concept (Encrypter)](https://github.com/joshmadakor1/EncrypterPOC)
-  - [Ransomware Proof of Concept (Decrypter)](https://github.com/joshmadakor1/DecrypterPOC)
-  - [Keylogger with Email Capability](https://github.com/joshmadakor1/Key-Logger-With-Email)
-- <b>Python</b>
-  - [Package Delivery Application (Datastructures and Algorithms Demo)](https://github.com/joshmadakor1/Package-Delivery-Pathfinding-Algorithm)
-
-
-
-
-
-[<img align="left" alt="JoshMadakor | Twitter" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/twitter.svg" />][twitter]
-[twitter]: https://twitter.com/joshmadakor
-
-[<img align="left" alt="JoshMadakor | YouTube" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/youtube.svg" />][youtube]
-[youtube]: https://www.youtube.com/c/joshmadakor
-
-[<img align="left" alt="JoshMadakor | Instagram" width="22px" src="https://cdn.jsdelivr.net/npm/simple-icons@v3/icons/instagram.svg" />][instagram]
-[instagram]: https://www.instagram.com/joshmadakor/
-
-
-**joshmadakor1/joshmadakor1** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
-
-Here are some ideas to get you started:
-
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
