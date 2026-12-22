@@ -4,8 +4,8 @@
 <h3 align="center">Civil Engineer | Structural Engineering | BIM</h3>
 
 <p align="center">
-  <a href="https://github.com/RickPyT">
-    <img src="https://img.shields.io/badge/GitHub-RickPyT-181717?style=flat&logo=github" alt="GitHub"/>
+  <a href="https://github.com/Peter-Toledo/Peter_Toledo">
+    <img src="https://img.shields.io/badge/GitHub-Peter_Toledo-181717?style=flat&logo=github" alt="GitHub"/>
   </a>
   <a href="https://www.linkedin.com/in/peter-toledo">
     <img src="https://img.shields.io/badge/LinkedIn-Peter%20Toledo-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"/>
