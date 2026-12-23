@@ -8,7 +8,7 @@
   <a href="https://www.linkedin.com/in/peter-toledo">
     <img src="https://img.shields.io/badge/LinkedIn-Connect-C06800?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
-  <a href="https://github.com/RickPyT">
+  <a href="https://github.com/Peter-Toledo/Peter_Toledo">
     <img src="https://img.shields.io/badge/GitHub-Portfolio-6E3D00?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
@@ -93,16 +93,16 @@ Enfocado en el modelado tridimensional, parametrización, coordinación multidis
 
 | Proyecto | Descripción | Herramientas |
 | :--- | :--- | :--- |
-| Modelado BIM de instalaciones | Modelado de canalizaciones eléctricas y sistemas de corrientes débiles. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
+| Modelado BIM de instalaciones | Modelado de canalizaciones eléctricas y sistemas de corrientes débiles. | <img src="https://img.shields.io/badge/Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white"/> |
 | Coordinación multidisciplinaria | Revisión de modelos y detección de interferencias entre especialidades. | <img src="https://img.shields.io/badge/Navisworks-6E3D00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Navisworks"/> / <img src="https://img.shields.io/badge/Autodesk%20Construction%20Cloud-C06800?style=for-the-badge" alt="ACC"/> |
-| Modelado BIM de estructuras e instalaciones | Modelado de estructuras, instalaciones sanitarias y eléctricas. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
-| Cuantificación BIM | Parametrización de elementos y generación de tablas de metrados. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
+| Modelado BIM de estructuras e instalaciones | Modelado de estructuras, instalaciones sanitarias y eléctricas. | <img src="https://img.shields.io/badge/Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white"/> |
+| Cuantificación BIM | Parametrización de elementos y generación de tablas de metrados. | <img src="https://img.shields.io/badge/Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white"/> |
 
 
 **Otros Software y herramientas empleadas:**
 
 <p align="left">
-  <img src="https://img.shields.io/badge/AutoCAD-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white"/>
   <img src="https://img.shields.io/badge/Dalux-6E3D00?style=for-the-badge" alt="Dalux"/>
 </p>
 
@@ -175,16 +175,6 @@ Interés en la aplicación de programación y herramientas digitales para optimi
 - Gestión e intercambio de información mediante Autodesk Construction Cloud (ACC).
 
 -->
-
----
-
-## 📂 Proyectos y trabajos técnicos destacados
-
-
-
-> Las evidencias gráficas y la documentación técnica de los proyectos se incorporarán progresivamente a los repositorios correspondientes.
-
----
 
 ## 🎓 Formación Académica
 
