@@ -1,170 +1,262 @@
 
-<h1 align="center">Hi, I'm Peter Toledo 👷‍♂️</h1>
-
-<h3 align="center">Civil Engineer | Structural Engineering | BIM</h3>
+<!-- ============ HEADER ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:FE9C02,50:C06800,100:6E3D00&height=220&section=header&text=Peter%20Toledo&fontSize=44&fontColor=ffffff&fontAlignY=38&desc=Ingeniería%20Civil%20%7C%20Ingeniería%20Estructural%20%7C%20BIM&descSize=16&descAlignY=60&animation=twinkling" width="100%" alt="Peter Toledo - Civil Engineering"/>
+</p>
 
 <p align="center">
-  <a href="https://github.com/Peter-Toledo/Peter_Toledo">
-    <img src="https://img.shields.io/badge/GitHub-Peter_Toledo-181717?style=flat&logo=github" alt="GitHub"/>
-  </a>
   <a href="https://www.linkedin.com/in/peter-toledo">
-    <img src="https://img.shields.io/badge/LinkedIn-Peter%20Toledo-0A66C2?style=flat&logo=linkedin" alt="LinkedIn"/>
-  </a>
-</p>
-
----
-
-## 👨‍💻 About Me
-
-Civil Engineering graduate focused on **Structural Engineering and Building Information Modeling (BIM)**.
-
-My professional interests include structural analysis and design, seismic engineering, BIM modeling and coordination, and the integration of digital tools into engineering workflows.
-
-I have experience in structural modeling, technical documentation, multidisciplinary BIM coordination, and model-based quantity takeoff. I am also interested in computational engineering and process automation using Python and Dynamo.
-
-I aim to combine engineering principles with digital methodologies to develop efficient, coordinated, and technically sound project solutions.
-
----
-
-## 🏗️ Structural Engineering
-
-Focused on structural analysis, design, and verification of building and industrial structures.
-
-### Areas of Interest and Experience
-
-- Structural analysis and modeling of steel structures.
-- Analysis and design of reinforced concrete elements.
-- Structural evaluation under gravity and seismic loads.
-- Load assignment and interpretation of structural results.
-- Structural verification and reinforcement proposals.
-- Preparation of calculation sheets and technical documentation.
-- Application of Peruvian building regulations (RNE) and AISC provisions.
-
-**Software and Tools:** SAP2000 · ETABS · Excel · Python
-
----
-
-## 🧱 BIM Engineering
-
-Focused on BIM modeling, multidisciplinary coordination, technical documentation, and information management throughout engineering projects.
-
-### BIM Modeling and Documentation
-
-- 3D modeling of structural and MEP systems using Autodesk Revit.
-- Development of parametric families, tags, and view templates.
-- Model parametrization and information structuring.
-- Preparation of technical documentation and model-based deliverables.
-- Generation of quantity schedules and model-based takeoffs.
-
-### BIM Coordination and Information Management
-
-- Multidisciplinary model coordination and review.
-- Clash detection and model validation.
-- Coordination of electrical and low-voltage systems.
-- Information exchange and document management.
-- Collaborative workflows using cloud-based platforms.
-
-**Software and Tools:** Revit · AutoCAD · Navisworks Manage · Autodesk Construction Cloud (ACC) · Dalux
-
----
-
-## 💻 Computational Engineering & Automation
-
-Exploring the application of programming and digital tools to improve engineering workflows and automate repetitive tasks.
-
-### Engineering Automation
-
-- Development of Python scripts for engineering calculations.
-- Automation of repetitive engineering tasks.
-- Exploration of computational methods for structural engineering.
-- Parametric workflows and BIM process optimization using Dynamo.
-
-### Data Management and Visualization
-
-- Organization and processing of technical information.
-- Model-based quantity extraction and data structuring.
-- Basic dashboard development and data visualization using Power BI.
-
-**Software and Tools:** Python · Dynamo · Excel · Power BI
-
----
-
-## 📂 Featured Projects
-
-This section highlights selected projects in Structural Engineering and BIM. Each project includes its own technical documentation, methodology, tools, and results.
-
-### 🏗️ Structural Engineering Projects
-
-| Project | Description | Software |
-| :--- | :--- | :--- |
-| [Structural Analysis of Steel Structures](PROJECT_LINK) | Structural modeling, load assignment, analysis, and verification. | SAP2000 |
-| [Reinforced Concrete Structural Analysis](PROJECT_LINK) | Structural modeling and evaluation of reinforced concrete elements. | ETABS |
-| [Structural Engineering Calculations](PROJECT_LINK) | Development of calculation sheets and engineering tools. | Excel / Python |
-
-### 🧱 BIM Engineering Projects
-
-| Project | Description | Software |
-| :--- | :--- | :--- |
-| [BIM Modeling of MEP Systems](PROJECT_LINK) | 3D modeling of electrical and low-voltage installations. | Revit |
-| [BIM Coordination and Clash Detection](PROJECT_LINK) | Multidisciplinary model review and coordination. | Navisworks |
-| [BIM-Based Quantity Takeoff](PROJECT_LINK) | Model parametrization and quantity extraction. | Revit |
-| [BIM Information Management](PROJECT_LINK) | Collaborative model and document management workflows. | ACC / Dalux |
-
-### 💻 Computational Engineering Projects
-
-| Project | Description | Software |
-| :--- | :--- | :--- |
-| [Engineering Automation](PROJECT_LINK) | Scripts for engineering calculations and repetitive tasks. | Python |
-| [BIM Data Processing](PROJECT_LINK) | Parametric workflows and information processing. | Dynamo / Python |
-
----
-
-## 🛠️ Software & Technical Skills
-
-| Area | Software / Tools |
-| :--- | :--- |
-| Structural Engineering | SAP2000, ETABS |
-| BIM Modeling | Autodesk Revit |
-| BIM Coordination | Navisworks Manage |
-| BIM Collaboration | Autodesk Construction Cloud, Dalux |
-| CAD | AutoCAD |
-| Programming | Python, Dynamo |
-| Data Visualization | Power BI |
-| Office and Documentation | Excel, Word |
-| Project Management | MS Project |
-
----
-
-## 📜 Certifications & Professional Development
-
-| Course / Program | Institution | Certificate |
-| :--- | :--- | :--- |
-| **Seismic Engineering and Structural Dynamics** | Ingenium | [Certificate 01](CERTIFICATE_LINK) · [Certificate 02](CERTIFICATE_LINK) |
-| **Professional Structural Modeler** | Fractal Studio | [View Certificate](CERTIFICATE_LINK) |
-| **Seismic Design of Reinforced Concrete Elements** | TEDI | [View Certificate](CERTIFICATE_LINK) |
-| **BIM Modeler with Revit MEP and Architecture** | SENCICO | [View Certificate](CERTIFICATE_LINK) |
-| **National Civil Engineering Students Congress (CONEIC)** | Arequipa | [View Certificate](CERTIFICATE_LINK) |
-| **AutoCAD Specialization Program** | CEPS – UNI | [View Certificate](CERTIFICATE_LINK) |
-
----
-
-## 🏆 Academic & Professional Activities
-
-- **Third Place – National BIM Modeling Competition, CONEIC 2023.**
-- Member of BIMFIC, Civil Engineering student group at UNFV.
-- Former Director of Research and President of BIMFIC.
-
----
-
-## 🤝 Connect with Me
-
-<p align="left">
-  <a href="https://www.linkedin.com/in/peter-toledo">
-    <img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+    <img src="https://img.shields.io/badge/LinkedIn-Connect-C06800?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="https://github.com/RickPyT">
-    <img src="https://img.shields.io/badge/GitHub-Follow-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-Portfolio-6E3D00?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </p>
 
-**Email:** lptoledof@outlook.es
+---
+
+## 👷‍♂️ Sobre mí
+
+<img align="right" width="125" src="assets/unfv-logo.png" alt="Universidad Nacional Federico Villarreal"/>
+
+Soy **egresado de Ingeniería Civil de la Universidad Nacional Federico Villarreal (UNFV)**, con orientación en **Ingeniería Estructural y metodología BIM**.
+
+Mi interés profesional se centra en el análisis y diseño de estructuras, la ingeniería sismorresistente, el modelado BIM, la coordinación multidisciplinaria y la aplicación de herramientas digitales en proyectos de ingeniería y construcción.
+
+Cuento con experiencia en modelado y evaluación de estructuras de acero y concreto armado, así como en modelado BIM de estructuras e instalaciones, elaboración de documentación técnica, cuantificación de elementos y coordinación de modelos digitales.
+
+Me interesa integrar los conocimientos de ingeniería con herramientas computacionales para optimizar procesos de análisis, diseño, modelado y gestión de información.
+
+**Áreas de interés:**
+- Análisis y diseño estructural.
+- Ingeniería sismorresistente.
+- Modelado y coordinación BIM.
+- Automatización de procesos de ingeniería.
+- Gestión y visualización de información de proyectos.
+
+---
+
+## 🏗️ Ingeniería Estructural
+
+Enfocado en el análisis, diseño, evaluación y verificación de estructuras de acero y concreto armado.
+
+### Análisis y diseño estructural
+
+- Modelado y análisis de estructuras industriales y no industriales.
+- Asignación de cargas y evaluación del comportamiento estructural.
+- Análisis y diseño de elementos de acero y concreto armado.
+- Evaluación de estructuras y planteamiento de alternativas de reforzamiento.
+- Elaboración y revisión de memorias de cálculo y documentación técnica.
+- Aplicación de criterios del Reglamento Nacional de Edificaciones (RNE) y normativa AISC.
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Herramientas |
+| :--- | :--- | :--- |
+| Análisis de estructuras de acero | Modelado, asignación de cargas y evaluación estructural de estructuras industriales y no industriales. | <img src="https://img.shields.io/badge/SAP2000-1F4E79?style=for-the-badge"/> |
+| Análisis de concreto armado | Modelado y evaluación de elementos estructurales de concreto armado. | <img src="https://img.shields.io/badge/SAP2000-1F4E79?style=for-the-badge"/> / <img src="https://img.shields.io/badge/ETABS-1F4E79?style=for-the-badge"/> |
+| Evaluación y reforzamiento estructural | Revisión de condiciones estructurales y planteamiento de alternativas de reforzamiento. | <img src="https://img.shields.io/badge/SAP2000-1F4E79?style=for-the-badge"/> |
+| Elaboración de memorias de cálculo | Redacción y revisión de memórias de cálculo del diseño de elementos estructurales y conexiones . | <img src="https://img.shields.io/badge/SAP2000-1F4E79?style=for-the-badge"/> |
+
+
+**Software y herramientas:**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/SAP2000-C06800?style=for-the-badge" alt="SAP2000"/>
+  <img src="https://img.shields.io/badge/ETABS-C06800?style=for-the-badge" alt="ETABS"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" alt="Excel"/>
+</p>
+
+---
+
+## 🧱 Ingeniería BIM
+
+Enfocado en el modelado tridimensional, parametrización, coordinación multidisciplinaria y gestión de información mediante metodología BIM.
+
+### Modelado BIM y documentación técnica
+
+- Modelado 3D de elementos estructurales e instalaciones sanitarias y eléctricas.
+- Modelado de canalizaciones para redes eléctricas y sistemas de corrientes débiles (CCTV, datos y seguridad).
+- Desarrollo de familias paramétricas, etiquetas y plantillas de vista.
+- Parametrización de elementos para la generación de tablas de cuantificación.
+- Elaboración y revisión de documentación técnica a partir de modelos BIM.
+
+### Coordinación BIM y gestión de información
+
+- Coordinación y revisión de modelos de distintas especialidades.
+- Detección y revisión de interferencias mediante modelos federados.
+- Intercambio y gestión colaborativa de información.
+- Coordinación interdisciplinaria mediante plataformas digitales.
+- Seguimiento de modelos y documentación técnica.
+
+### 🚀 Proyectos destacados
+
+| Proyecto | Descripción | Herramientas |
+| :--- | :--- | :--- |
+| Modelado BIM de instalaciones | Modelado de canalizaciones eléctricas y sistemas de corrientes débiles. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
+| Coordinación multidisciplinaria | Revisión de modelos y detección de interferencias entre especialidades. | <img src="https://img.shields.io/badge/Navisworks-6E3D00?style=for-the-badge&logo=autodesk&logoColor=white" alt="Navisworks"/> / <img src="https://img.shields.io/badge/Autodesk%20Construction%20Cloud-C06800?style=for-the-badge" alt="ACC"/> |
+| Modelado BIM de estructuras e instalaciones | Modelado de estructuras, instalaciones sanitarias y eléctricas. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
+| Cuantificación BIM | Parametrización de elementos y generación de tablas de metrados. | <img src="https://img.shields.io/badge/Revit-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="Revit"/> |
+
+
+**Otros Software y herramientas empleadas:**
+
+<p align="left">
+  <img src="https://img.shields.io/badge/AutoCAD-FF8A02?style=for-the-badge&logo=autodesk&logoColor=white" alt="AutoCAD"/>
+  <img src="https://img.shields.io/badge/Dalux-6E3D00?style=for-the-badge" alt="Dalux"/>
+</p>
+
+---
+
+<!--
+<p align="left">
+  <img src="https://img.shields.io/badge/ETABS-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SAP2000-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/SAFE-1F4E79?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/OpenSees-4B6584?style=for-the-badge"/>
+  <img src="https://img.shields.io/badge/Revit-186BFF?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/AutoCAD-E51050?style=for-the-badge&logo=autodesk&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"/>
+</p>
+-->
+
+
+## 💻 Ingeniería Computacional y Herramientas Digitales
+
+Interés en la aplicación de programación y herramientas digitales para optimizar procedimientos de ingeniería y procesamiento de información.
+
+### Automatización de ingeniería
+
+- Desarrollo de scripts para cálculos y procesamiento de información técnica.
+- Automatización de tareas repetitivas mediante herramientas computacionales.
+- Exploración de flujos de trabajo paramétricos aplicados a BIM.
+- Aplicación de Python y Dynamo en procesos de ingeniería.
+
+### Gestión y visualización de información
+
+- Organización y procesamiento de información técnica.
+- Generación de tablas de cuantificación y extracción de datos desde modelos BIM.
+- Visualización de información e indicadores mediante Power BI.
+
+**Herramientas:**
+
+<p align="left">
+  <img src="https://skillicons.dev/icons?i=python,github,vscode,latex&perline=5" alt="Programming tools"/>
+<!--  <img src="https://img.shields.io/badge/Dynamo-C06800?style=for-the-badge" alt="Dynamo"/>
+  <img src="https://img.shields.io/badge/Power%20BI-6E3D00?style=for-the-badge&logo=powerbi&logoColor=white" alt="Power BI"/>  -->
+</p>
+
+---
+<!--
+## 💼 Experiencia Profesional
+
+### CJE Ingenieros S.A.C.
+**Modelador BIM** | Junio 2026 – Octubre 2026
+
+- Modelado BIM de canalizaciones para redes eléctricas y sistemas de corrientes débiles en Autodesk Revit, con nivel de desarrollo LOD 300/400.
+- Desarrollo de familias paramétricas, etiquetas y plantillas de vista.
+- Automatización de metrados y cuantificación mediante tablas paramétricas.
+- Coordinación interdisciplinaria y detección de interferencias mediante Navisworks Manage, ACC y Dalux.
+
+### Ch&C Ingenieros S.A.C.
+**Asistente de Ingeniero Estructural** | Junio 2025
+
+- Modelado y evaluación de estructuras industriales y no industriales para proyectos del sector minero.
+- Análisis estructural y diseño de elementos de acero y concreto armado mediante SAP2000.
+- Elaboración y revisión de memorias de cálculo, hojas de cálculo y documentación técnica.
+- Evaluación de estructuras y planteamiento de alternativas de reforzamiento conforme al RNE y AISC.
+
+### COIMPLE Servicios Generales en Proyectos S.A.C.
+**Modelador BIM / Asistente de Oficina Técnica** | Febrero 2025
+
+- Modelado BIM de estructuras e instalaciones sanitarias y eléctricas mediante Autodesk Revit.
+- Elaboración de metrados, tablas de cuantificación y parametrización de elementos.
+- Coordinación de modelos y códigos de montaje.
+- Gestión e intercambio de información mediante Autodesk Construction Cloud (ACC).
+
+-->
+
+---
+
+## 📂 Proyectos y trabajos técnicos destacados
+
+
+
+> Las evidencias gráficas y la documentación técnica de los proyectos se incorporarán progresivamente a los repositorios correspondientes.
+
+---
+
+## 🎓 Formación Académica
+
+**Universidad Nacional Federico Villarreal (UNFV)**
+
+- Egresado de Ingeniería Civil.
+
+---
+
+## 📜 Certificaciones y Formación Complementaria
+
+| Curso / Programa | Institución | Certificado |
+| :--- | :--- | :--- |
+| **Ingeniería Sísmica y Dinámica Estructural** | Ingenium | [Certificado 01](https://1drv.ms/b/c/f6570a96a7cb2f79/IQCm3D0jwPeDQo4Tl4emQo79AfLh18kdNxS1cpBeU2uvypY?e=YWdSWC) · [Certificado 02](https://1drv.ms/b/c/f6570a96a7cb2f79/IQBNA7oDrjDTRbsUHcjXKSs7ARpXMiExqYgPadg8YjqFJKI?e=LXJsm3) |
+| **Especialista Modelador Structure – Nivel Profesional** | Fractal Studio | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2BkMAAAAAAUoawpkYokNl4guUZjTMToU?e=V9gVC4) |
+| **Diseño Sísmico de Elementos de Concreto Armado** | TEDI | [Agregar enlace](#) |
+| **Modelador BIM con Revit MEP y Architecture** | SENCICO | [Agregar enlace](#) |
+| **Congreso Nacional de Estudiantes de Ingeniería Civil (CONEIC)** | Arequipa | [Agregar enlace](#) |
+| **Programa de Especialización en AutoCAD** | CEPS – UNI | [Agregar enlace](#) |
+
+---
+
+## 🏆 Actividades Académicas y Participación Profesional
+
+### BIMFIC – Universidad Nacional Federico Villarreal
+
+Participación en el grupo estudiantil BIMFIC, vinculado a la difusión y desarrollo de conocimientos sobre metodología BIM.
+
+- Desempeño como Director de Investigaciones.
+- Desempeño como Presidente del grupo estudiantil.
+- Participación en actividades académicas y de difusión de conocimientos BIM.
+
+### Concurso Nacional de Modelado BIM – CONEIC 2023
+
+- Tercer puesto en el concurso nacional de modelado BIM.
+
+---
+
+## 🛠️ Software y Competencias Técnicas
+
+| Área | Software / Herramientas |
+| :--- | :--- |
+| Ingeniería Estructural | SAP2000, ETABS |
+| Modelado BIM | Autodesk Revit |
+| Coordinación BIM | Navisworks Manage |
+| Gestión BIM | Autodesk Construction Cloud, Dalux |
+| Diseño CAD | AutoCAD |
+| Programación | Python |
+| Automatización BIM | Dynamo |
+| Visualización de datos | Power BI |
+| Gestión y documentación | Microsoft Excel, Word, MS Project |
+
+---
+
+## 🤝 Contacto
+
+<p align="center">
+  <a href="https://www.linkedin.com/in/peter-toledo">
+    <img src="https://img.shields.io/badge/LinkedIn-Peter%20Toledo-C06800?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/>
+  </a>
+  <a href="https://github.com/RickPyT">
+    <img src="https://img.shields.io/badge/GitHub-RickPyT-6E3D00?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+  </a>
+</p>
+
+<p align="center">
+  📍 Lima, Perú
+</p>
+
+---
+
+<!-- ============ FOOTER ============ -->
+<p align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6E3D00,50:C06800,100:FE9C02&height=130&section=footer&animation=twinkling" width="100%" alt="Footer"/>
+</p>
