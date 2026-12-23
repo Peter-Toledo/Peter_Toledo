@@ -190,10 +190,10 @@ Interés en la aplicación de programación y herramientas digitales para optimi
 | :--- | :--- | :--- |
 | **Ingeniería Sísmica y Dinámica Estructural** | Ingenium | [Certificado 01](https://1drv.ms/b/c/f6570a96a7cb2f79/IQCm3D0jwPeDQo4Tl4emQo79AfLh18kdNxS1cpBeU2uvypY?e=YWdSWC) · [Certificado 02](https://1drv.ms/b/c/f6570a96a7cb2f79/IQBNA7oDrjDTRbsUHcjXKSs7ARpXMiExqYgPadg8YjqFJKI?e=LXJsm3) |
 | **Especialista Modelador Structure – Nivel Profesional** | Fractal Studio | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2BkMAAAAAAUoawpkYokNl4guUZjTMToU?e=V9gVC4) |
-| **Diseño Sísmico de Elementos de Concreto Armado** | TEDI | [Agregar enlace](#) |
-| **Modelador BIM con Revit MEP y Architecture** | SENCICO | [Agregar enlace](#) |
-| **Congreso Nacional de Estudiantes de Ingeniería Civil (CONEIC)** | Arequipa | [Agregar enlace](#) |
-| **Programa de Especialización en AutoCAD** | CEPS – UNI | [Agregar enlace](#) |
+| **Diseño Sísmico de Elementos de Concreto Armado** | TEDI | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2mqAAAAAAAciugSD0jxTC2srJtUpNHpA?e=zIlQZ1) |
+| **Modelador BIM con Revit MEP y Architecture** | SENCICO | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2AkMAAAAAAdILbRI_JxxuCzslnld78KU?e=tQUgnD) |
+| **Congreso Nacional de Estudiantes de Ingeniería Civil (CONEIC)** | Arequipa | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQB5L8unlgpXIID2CkMAAAAAASlFdGeUcEpEGzYit1i9ogo?e=4W7iej) |
+| **Programa de Especialización en AutoCAD** | CEPS – UNI | [Ver certificado](https://1drv.ms/b/c/f6570a96a7cb2f79/IQCoRQ00ASOmTYzYzTcZEdhpAcSVviFgbAaPSPaGcuu1U6M?e=2ZplP0) |
 
 ---
 
