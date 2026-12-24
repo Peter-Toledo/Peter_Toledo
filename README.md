@@ -16,8 +16,9 @@
 ---
 
 ## 👷‍♂️ Sobre mí
-
+<!--
 <img align="right" width="125" src="assets/unfv-logo.png" alt="Universidad Nacional Federico Villarreal"/>
+-->
 
 Soy **egresado de Ingeniería Civil de la Universidad Nacional Federico Villarreal (UNFV)**, con orientación en **Ingeniería Estructural y metodología BIM**.
 
